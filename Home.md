@@ -8,7 +8,7 @@ What´s so special about him?
 
 There´s not one single line of code that does work succesfully in his projects!
 
-THERE ARE SO FUCKING MANY MISTACES ITS AMAZING!
+THERE ARE SO FUCKING MANY MISTAKES ITS AMAZING!
 
 
 -batl
